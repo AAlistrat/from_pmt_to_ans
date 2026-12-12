@@ -1,0 +1,6 @@
+.obsidian/
+!.obsidian/snippets/
+*.pdf
+
+.DS_Store
+Thumbs.db
